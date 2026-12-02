@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Do UC’s Business Analytics courses teach what employers ask for?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&family=Open+Sans:wght@400;600;700&family=Gentium+Book+Basic:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fff;--fg:#333;--mut:#595959;--panel:#f3f3f3;--line:#e0dfe3;--red:#e00122;--dred:#b8011c;--rt:#e00122;--full:#333;--part:#d1b179;--none:#e00122;--us:#333;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1e1e;--fg:#f3f3f3;--mut:#c4c4c8;--panel:#2c2c2c;--line:#4a4a4a;--rt:#fff;--full:#e0dfe3;--us:#f3f3f3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1e1e1e;--fg:#f3f3f3;--mut:#c4c4c8;--panel:#2c2c2c;--line:#4a4a4a;--rt:#fff;--full:#e0dfe3;--us:#f3f3f3;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 "Open Sans",Arial,sans-serif}
+h1,h2,h3{font-family:Jost,Arial,sans-serif;margin:0;line-height:1.1}
+header{background:var(--red);color:#fff;padding:12px 24px;font:600 15px Jost,Arial,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+.hero{padding:56px 0 24px}
+h1{font-weight:800;font-size:clamp(34px,6vw,64px);letter-spacing:-.02em;max-width:17ch}
+.lede{font:italic 400 clamp(20px,2.6vw,26px)/1.45 "Gentium Book Basic",Georgia,serif;max-width:46ch;margin:22px 0 0}
+.guess{background:var(--panel);padding:20px 24px;margin-top:28px;max-width:640px;border-radius:4px}.guess h2{font-size:22px}.guess input{width:100%;margin:14px 0 8px}
+.btn{font:600 15px "Open Sans",Arial,sans-serif;background:var(--red);color:#fff;border:0;border-radius:4px;padding:10px 18px;cursor:pointer}.btn:hover{background:var(--dred)}.btn:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.by{font:600 18px Jost,Arial,sans-serif;margin:28px 0 6px}.me{max-width:62ch;margin:0;color:var(--mut)}
+.lede b{font-style:normal;font-family:Jost,Arial,sans-serif;font-weight:800;color:var(--rt)}
+section{padding:44px 0 8px;border-top:1px solid var(--line);margin-top:40px}
+h2{font-weight:600;font-size:clamp(26px,3.6vw,38px);max-width:24ch}
+.sub{color:var(--mut);max-width:62ch;margin:10px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{font:600 14px "Open Sans",Arial,sans-serif;border:1.5px solid var(--fg);background:transparent;color:var(--fg);border-radius:999px;padding:6px 14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.chip:focus-visible,.row:focus-visible,input:focus-visible{outline:3px solid var(--dred);outline-offset:2px}
+@media (prefers-color-scheme:dark){.chip:focus-visible,.row:focus-visible,input:focus-visible{outline-color:#fff}}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--fg);font:12px "Open Sans",Arial,sans-serif}
+.mut{fill:var(--mut)!important}
+.wrap{width:100%;min-width:0;padding-bottom:8px}.wrap>svg{width:100%;min-width:0;max-width:100%;overflow:visible} .row span:first-child{overflow-wrap:anywhere} @media(max-width:600px){.row{grid-template-columns:minmax(105px,1fr) minmax(45px,1fr) 40px 64px;gap:6px;font-size:13px}}
+.take{border-left:6px solid var(--red);padding:4px 0 4px 16px;margin:18px 0 0;max-width:64ch}
+.take strong{font-family:Jost,Arial,sans-serif;font-size:20px}
+.row{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(120px,210px) 1fr 52px 74px;gap:12px;align-items:center;width:100%;padding:5px 8px;cursor:pointer;border-radius:4px}
+.row:hover,.row[aria-pressed=true]{background:var(--panel)}
+.track{height:20px;background:var(--panel);border-radius:3px;overflow:hidden}.row:hover .track,.row[aria-pressed=true] .track{background:var(--line)}
+.track i{display:block;height:100%;transition:width .35s}
+.v{font-weight:700;text-align:right}.tg{font-size:13px;color:var(--mut)}
+.leg{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:0 0 10px}.leg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;background:var(--c)}
+.panel{background:var(--panel);padding:16px 20px;margin-top:16px;border-radius:4px;min-height:84px}
+.ctl{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:14px;font-size:14px}.ctl label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+input[type=range]{width:240px;max-width:100%;accent-color:var(--red)}
+#tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);padding:8px 10px;border-radius:4px;font-size:13px;line-height:1.4;max-width:260px;display:none;z-index:9}
+ol{padding-left:20px;max-width:66ch}li{margin:8px 0}
+.note{font-size:13px;color:var(--mut);max-width:80ch;margin-top:28px}
+@media (prefers-reduced-motion:reduce){.track i{transition:none}}
+</style></head><body>
+<header>University of Cincinnati · Lindner College of Business · Business Analytics</header>
+<main>
+<div class="hero">
+<h1>Do our analytics courses teach what employers ask for?</h1>
+<div class="guess"><h2>Take a guess first</h2>
+<p id="gq" style="margin:8px 0 0">Across the measured occupation technology requirements, what share do you think UC’s analytics courses fully teach?</p>
+<div id="gctl"><input id="gs" type="range" min="0" max="100" step="1" value="50" aria-label="Your guess, in percent"><div style="display:flex;justify-content:space-between;align-items:center"><b id="gv" style="font:800 28px Jost,Arial,sans-serif">50%</b><button class="btn" id="gb">Reveal the answer</button></div></div>
+<p id="gres" aria-live="polite" style="margin:0"></p></div>
+<p class="lede" id="lede" hidden></p>
+<p class="by">By Clara Mouchenier, Collin Anderson, Isabella Lambrinides, and Marissa Le</p>
+<p class="me">We are students in UC’s Business Analytics major, and we are all looking for jobs. We built this to check whether what we have learned matches what employers ask for, and to show employers where our skills make us a valuable addition to their teams.</p>
+</div>
+
+<section id="s1"><h2>Analytics hiring is still below where it stood in 2020</h2>
+<p class="sub"><b>How to read this chart:</b> it is an index, not a percentage of anything. Each line is the number of job postings in that sector, scaled so February 2020 equals 100. A reading of 150 means 50% more postings than in February 2020; a reading of 60 means 40% fewer. Add sectors to compare Data &amp; Analytics with the rest of the market.</p>
+<div class="chips" id="hchips" role="group" aria-label="Sectors"></div>
+<div class="wrap"><svg id="hire" viewBox="0 0 960 400" role="img" aria-label="Job posting index by sector since February 2020"></svg></div>
+<p class="take" id="t1"></p></section>
+
+<section id="s2"><h2>Employers ask for a lot that no course teaches</h2>
+<p class="sub">Share of occupations whose requirements include each technology. Pick a job family, then select a skill to see where it is taught.</p>
+<div class="chips" id="gchips" role="group" aria-label="Job family"></div>
+<div class="leg"><span style="--c:var(--full)">Fully covered</span><span style="--c:var(--part)">Partly covered</span><span style="--c:var(--none)">No course teaches it</span></div>
+<div id="bars"></div>
+<div class="panel" id="detail" aria-live="polite"></div>
+<p class="take" id="t2"></p></section>
+
+<section id="s3"><h2>How technical skills are distributed across the curriculum</h2>
+<p class="sub">Large dots mark a course’s primary skills, small dots its supporting skills. Skills run from top to bottom by measured occupation technology prevalence; the last six have no comparable demand measure.</p>
+<p class="note" style="margin:0 0 10px;font-size:12px">Hover over a course number to see its full title.</p>
+<div class="wrap"><svg id="mx" viewBox="0 0 1000 610" role="img" aria-label="Courses by skills taught"></svg></div>
+<p class="take" id="t3"></p></section>
+
+<section id="s4"><h2>Which growing jobs does our curriculum reach?</h2>
+<p class="sub">Each bubble is an occupation in a business, finance, computing or management family. Bubble size is yearly openings. Alignment scores use the original curriculum mapping pending recalculation.</p>
+<p class="note" style="margin:0 0 14px">Quadrants use fixed thresholds: 5% projected growth and 25% curriculum alignment.</p>
+<div class="leg"><span style="--c:#e00122">Computing</span><span style="--c:#d1b179">Business &amp; finance</span><span style="--c:#a7a5aa">Management</span></div>
+<div class="wrap"><svg id="sc" viewBox="0 0 960 468" role="img" aria-label="Occupation growth versus curriculum alignment"></svg></div>
+<p class="take" id="t4"></p></section>
+
+<section id="s5"><h2>Where the curriculum could close the gap</h2>
+<p class="sub">These are readings of the data above, offered as starting points for discussion.</p>
+<ol id="recs"></ol>
+<p class="note">Sources: Indeed Hiring Lab daily postings (through 13 Nov 2026), O*NET occupation skills and technologies, BLS projections and wages, and a UC BANA course-to-skill mapping. Skills without measured occupation-level technology prevalence (statistics, forecasting, machine learning and others) are excluded from demand rankings; missing data does not mean missing demand. Coverage categories are assessed separately from primary/supporting course mappings. Career alignment scores are precomputed from the original mapping and have not yet been recalculated for the revised course mappings.</p></section>
+</main><div id="tip"></div>
+<script>
+const D={"G":["All selected","Business & finance","Computing","Management","Outside core"],"oc":{"All selected":190,"Business & finance":41,"Computing":36,"Management":55,"Outside core":58},"sk":[["Excel & spreadsheets","Full",[0.989,1.0,0.972,1.0,0.983]],["Relational databases","Full",[0.837,0.902,1.0,0.727,0.793]],["ERP & CRM systems","None",[0.789,0.878,0.861,0.818,0.655]],["Software engineering","Partial",[0.668,0.585,1.0,0.509,0.672]],["Project management","Partial",[0.637,0.585,0.806,0.8,0.414]],["SQL","Full",[0.589,0.561,1.0,0.418,0.517]],["BI & dashboards","Full",[0.453,0.512,0.694,0.4,0.31]],["Python","Full",[0.405,0.146,0.944,0.109,0.534]],["Cloud computing","None",[0.347,0.244,0.778,0.327,0.172]],["R","Partial",[0.311,0.146,0.667,0.182,0.328]],["Git & version control","None",[0.226,0.098,0.778,0.036,0.155]],["Big data & distributed computing","None",[0.195,0.073,0.639,0.109,0.086]],["Data engineering & ETL","Partial",[0.147,0.073,0.528,0.091,0.017]],["Generative AI & LLMs","None",[0.032,0.0,0.139,0.0,0.017]],["Data cleaning & transformation","Partial",[null,null,null,null,null]],["Financial modeling","Partial",[null,null,null,null,null]],["Forecasting","Full",[null,null,null,null,null]],["Machine learning","Partial",[null,null,null,null,null]],["Optimization & simulation","Full",[null,null,null,null,null]],["Statistics","Full",[null,null,null,null,null]]],"courses":{"BANA 2081":"Business Analytics 1","BANA 2082":"Business Analytics 2","BANA 4080":"Data Mining and Analysis","BANA 4085":"Spreadsheet Analysis","BANA 4090":"Forecasting and Risk Analysis","BANA 4095":"Decision Models","BANA 4137":"Descriptive Analytics and Data Visualization","BANA 4143":"Data Management and Analytics","MATH 1061":"Calculus 1","MATH 1062":"Calculus 2","MATH 2063":"Multivariable Calculus","MATH 2073":"Ordinary Differential Equations","MATH 2076":"Linear Algebra"},"tm":[["BANA 2081","Excel & spreadsheets","P"],["BANA 2081","Statistics","P"],["BANA 2082","BI & dashboards","S"],["BANA 2082","Excel & spreadsheets","P"],["BANA 2082","Forecasting","S"],["BANA 2082","Machine learning","S"],["BANA 2082","Optimization & simulation","S"],["BANA 2082","Statistics","S"],["BANA 4080","Data cleaning & transformation","S"],["BANA 4080","Machine learning","P"],["BANA 4080","Python","P"],["BANA 4080","R","S"],["BANA 4080","Statistics","S"],["BANA 4085","BI & dashboards","S"],["BANA 4085","Data cleaning & transformation","S"],["BANA 4085","Excel & spreadsheets","P"],["BANA 4085","Financial modeling","P"],["BANA 4085","Optimization & simulation","S"],["BANA 4090","Forecasting","P"],["BANA 4090","Machine learning","S"],["BANA 4090","R","P"],["BANA 4090","Statistics","P"],["BANA 4095","Excel & spreadsheets","P"],["BANA 4095","Optimization & simulation","P"],["BANA 4095","Python","P"],["BANA 4095","Statistics","S"],["BANA 4137","BI & dashboards","P"],["BANA 4137","Data cleaning & transformation","S"],["BANA 4143","Data cleaning & transformation","P"],["BANA 4143","Data engineering & ETL","P"],["BANA 4143","Project management","S"],["BANA 4143","Python","P"],["BANA 4143","R","S"],["BANA 4143","Relational databases","P"],["BANA 4143","SQL","P"],["BANA 4143","Software engineering","S"],["MATH 1061","Optimization & simulation","S"],["MATH 2063","Optimization & simulation","S"],["MATH 2076","Machine learning","S"],["MATH 2076","Statistics","S"]],"occ":[["Chief executives","Management",3.2,19.1,22.4,214],["General and operations managers","Management",5.0,285.0,21.4,106],["Advertising and promotions managers","Management",-3.7,2.3,23.2,134],["Marketing managers","Management",6.9,34.0,21.6,167],["Sales managers","Management",4.5,47.3,23.0,148],["Public relations managers","Management",5.7,6.1,20.7,147],["Fundraising managers","Management",5.4,3.7,23.6,125],["Administrative services managers","Management",5.2,22.0,21.9,114],["Facilities managers","Management",4.6,14.2,18.7,107],["Computer and information systems managers","Management",15.8,53.5,25.4,175],["Financial managers","Management",9.7,65.6,29.9,167],["Industrial production managers","Management",2.6,17.0,19.7,126],["Purchasing managers","Management",4.0,6.4,23.3,148],["Transportation, storage, and distribution managers","Management",6.1,18.3,22.2,107],["Compensation and benefits managers","Management",1.1,1.6,27.0,149],["Human resources managers","Management",5.5,16.8,21.6,149],["Training and development managers","Management",6.4,4.1,21.0,133],["Farmers, ranchers, and other agricultural managers","Management",-3.4,70.8,19.0,90],["Construction managers","Management",9.1,49.7,20.8,115],["Education and childcare administrators, preschool and daycare","Management",-3.1,5.2,19.6,59],["Education administrators, kindergarten through secondary","Management",-0.3,20.6,20.4,106],["Education administrators, postsecondary","Management",1.8,14.5,21.4,105],["Architectural and engineering managers","Management",5.5,14.9,22.0,171],["Food service managers","Management",5.8,38.8,20.4,69],["Gambling managers","Management",3.6,0.6,23.9,93],["Entertainment and recreation managers, except gambling","Management",6.0,5.1,19.2,80],["Lodging managers","Management",3.8,5.5,21.2,69],["Medical and health services managers","Management",24.2,62.3,22.5,124],["Natural sciences managers","Management",8.2,9.2,22.2,167],["Postmasters and mail superintendents","Management",-0.3,0.9,20.7,97],["Property, real estate, and community association managers","Management",3.7,36.9,21.6,70],["Social and community service managers","Management",7.2,18.5,21.1,80],["Emergency management directors","Management",3.9,1.1,20.1,93],["Funeral home managers","Management",4.1,2.6,20.0,79],["Personal service managers, all other","Management",6.2,2.0,19.7,70],["Managers, all other","Management",4.9,100.9,21.6,142],["Agents and business managers of artists, performers, and athletes","Business & finance",9.7,2.4,21.5,83],["Claims adjusters, examiners, and investigators","Business & finance",-5.5,20.9,24.4,78],["Insurance appraisers, auto damage","Business & finance",-8.7,0.7,23.5,78],["Compliance officers","Business & finance",3.8,32.7,21.8,81],["Cost estimators","Business & finance",-3.1,17.6,28.2,79],["Human resources specialists","Business & finance",6.4,73.7,21.3,76],["Farm labor contractors","Business & finance",7.4,0.1,20.0,58],["Labor relations specialists","Business & finance",2.1,4.8,22.8,95],["Logisticians","Business & finance",17.6,26.6,24.8,82],["Project management specialists","Business & finance",6.7,76.5,22.4,102],["Management analysts","Business & finance",10.1,94.1,24.4,102],["Meeting, convention, and event planners","Business & finance",5.8,16.8,20.3,61],["Fundraisers","Business & finance",5.5,10.0,24.3,73],["Compensation, benefits, and job analysis specialists","Business & finance",6.0,9.0,26.3,78],["Training and development specialists","Business & finance",10.8,46.0,20.2,69],["Market research analysts and marketing specialists","Business & finance",7.0,82.0,26.6,79],["Business operations specialists, all other","Business & finance",3.9,98.7,22.4,83],["Accountants and auditors","Business & finance",5.0,115.3,29.3,84],["Budget analysts","Business & finance",1.9,2.9,33.7,92],["Credit analysts","Business & finance",-4.3,3.1,32.9,84],["Personal financial advisors","Business & finance",1.4,17.1,30.1,105],["Insurance underwriters","Business & finance",-3.8,6.8,26.4,81],["Financial examiners","Business & finance",9.3,4.5,32.2,94],["Credit counselors","Business & finance",3.3,2.0,25.9,52],["Loan officers","Business & finance",1.1,17.1,27.2,77],["Tax examiners and collectors, and revenue agents","Business & finance",-1.0,4.4,26.4,62],["Tax preparers","Business & finance",4.7,9.4,29.7,55],["Financial specialists, all other","Business & finance",4.1,9.4,32.4,81],["Computer systems analysts","Computing",7.9,32.9,25.1,106],["Information security analysts","Computing",21.0,14.1,24.2,129],["Computer and information research scientists","Computing",21.8,2.9,26.2,140],["Computer network support specialists","Computing",1.2,9.0,23.2,76],["Computer user support specialists","Computing",-3.5,39.7,21.9,62],["Computer network architects","Computing",7.7,9.6,22.4,134],["Database administrators","Computing",-0.1,3.3,27.8,105],["Database architects","Computing",9.4,3.9,30.9,140],["Network and computer systems administrators","Computing",-4.1,13.4,24.1,99],["Computer programmers","Computing",-7.3,4.4,28.9,100],["Software developers","Computing",10.2,95.3,29.6,136],["Software quality assurance analysts and testers","Computing",5.7,10.7,27.9,104],["Web developers","Computing",3.8,5.3,28.3,93],["Web and digital interface designers","Computing",6.0,8.3,26.7,104],["Computer occupations, all other","Computing",5.1,27.0,24.7,117],["Actuaries","Computing",9.2,1.5,37.1,130],["Mathematicians","Computing",0.6,0.1,31.8,127],["Operations research analysts","Computing",11.9,7.5,31.5,89],["Statisticians","Computing",11.0,1.9,31.1,106],["Data scientists","Computing",34.6,24.8,29.7,120],["Mathematical science occupations, all other","Computing",7.1,0.2,28.2,81]],"months":["2020-02","2020-03","2020-04","2020-05","2020-06","2020-07","2020-08","2020-09","2020-10","2020-11","2020-12","2021-01","2021-02","2021-03","2021-04","2021-05","2021-06","2021-07","2021-08","2021-09","2021-10","2021-11","2021-12","2022-01","2022-02","2022-03","2022-04","2022-05","2022-06","2022-07","2022-08","2022-09","2022-10","2022-11","2022-12","2023-01","2023-02","2023-03","2023-04","2023-05","2023-06","2023-07","2023-08","2023-09","2023-10","2023-11","2023-12","2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11"],"hire":{"Data & Analytics":[99.8,96.4,69.6,57.7,56.8,60.3,61.6,65.3,70.0,76.9,82.8,85.4,93.2,102.1,110.1,117.9,124.0,132.2,140.6,152.7,160.6,174.5,188.3,188.0,195.8,200.3,199.1,197.8,189.9,181.8,170.0,160.0,150.6,141.8,132.5,125.1,117.2,106.6,100.0,94.0,87.2,83.7,80.6,79.0,76.3,74.1,73.9,74.0,71.9,70.6,70.2,70.5,70.5,69.9,68.3,69.5,69.4,68.5,67.9,67.1,65.7,63.6,63.5,61.0,62.5,61.5,61.3,59.2,59.1,59.8,59.1,59.3,61.5,62.1,62.6,62.3,61.3,62.1,60.3,61.6,63.1,62.0],"Software Development":[99.7,98.2,77.4,66.6,65.2,67.3,70.1,72.9,77.8,83.6,90.0,93.4,102.6,112.2,120.4,131.3,137.5,145.7,158.2,173.6,186.3,202.5,213.8,216.1,229.2,228.7,224.8,226.7,217.9,202.0,187.3,173.9,160.7,147.1,135.3,126.3,114.1,102.5,98.1,97.3,86.9,83.5,79.4,77.3,75.1,73.0,72.5,71.8,71.1,70.8,70.4,69.1,69.9,70.1,68.4,69.4,68.6,67.3,67.4,67.5,64.9,62.3,63.5,62.7,65.4,65.4,66.1,64.7,64.9,66.2,66.9,68.1,70.3,71.6,72.8,74.1,73.1,75.0,74.4,77.1,79.4,81.6],"Marketing":[100.6,93.7,53.3,44.7,47.6,53.1,58.3,65.6,72.2,79.2,85.2,89.5,97.3,107.4,119.6,130.7,139.0,145.0,150.1,157.2,164.9,172.4,176.1,175.8,183.6,184.7,179.7,175.5,166.7,155.9,146.2,138.8,131.4,125.1,118.2,112.7,105.7,100.3,99.7,96.5,91.8,88.7,88.3,87.4,86.2,85.2,84.2,83.1,81.1,81.0,81.2,80.6,79.8,79.7,79.3,80.9,78.4,77.9,79.2,82.1,79.8,77.4,75.7,74.6,75.0,74.8,77.3,77.7,77.9,78.5,79.6,79.3,76.7,74.8,74.1,75.8,74.0,74.7,76.5,76.3,76.1,78.1],"Management":[99.3,93.0,71.8,65.7,71.2,76.4,81.5,85.0,89.6,92.1,92.3,93.4,96.4,102.2,109.4,114.8,120.2,124.7,127.9,131.6,135.1,142.6,146.5,145.4,147.1,147.5,147.4,146.5,144.2,142.8,141.4,139.8,137.5,136.7,131.8,126.5,120.5,120.1,122.2,121.5,120.1,119.2,118.2,117.8,117.9,116.4,115.4,115.1,112.5,113.3,113.6,108.8,105.8,106.8,108.1,107.6,107.3,107.2,106.9,106.9,104.9,103.5,102.0,101.2,100.6,100.0,101.5,98.0,96.4,97.9,100.1,101.2,101.4,100.9,100.7,100.8,98.9,100.0,101.3,102.8,104.4,105.6],"Banking & Finance":[102.2,101.9,67.1,56.2,58.0,65.6,71.2,77.1,84.2,88.9,95.3,96.0,101.4,107.8,114.3,119.9,126.3,131.2,137.3,146.2,154.4,164.2,177.2,175.3,181.8,184.3,187.2,188.0,185.4,179.7,172.3,163.6,155.4,147.4,139.8,134.0,126.6,119.3,114.5,113.1,108.5,107.1,104.2,102.4,100.7,96.3,93.3,93.8,99.1,95.3,96.6,96.0,94.4,92.7,92.6,94.0,92.5,93.1,93.2,94.5,95.5,94.9,94.6,93.5,96.6,97.4,97.0,96.3,95.7,96.0,98.1,101.0,103.7,102.4,102.4,102.9,100.6,105.4,102.8,104.9,106.9,108.6],"Accounting":[101.1,94.6,61.0,60.1,64.9,69.6,73.2,79.0,89.3,105.1,116.1,101.7,104.3,113.8,122.3,129.5,137.4,144.2,156.7,167.0,179.2,192.6,197.0,189.7,201.2,209.3,203.0,201.8,201.1,201.6,207.7,199.9,196.3,193.0,188.6,180.5,174.2,159.8,152.2,150.2,146.1,151.2,154.6,149.4,147.1,146.2,143.4,141.0,138.0,130.7,119.0,119.0,118.4,119.6,125.2,132.5,128.6,128.8,128.6,126.1,121.7,121.3,97.0,98.8,101.6,106.0,112.9,110.3,111.0,109.8,111.4,112.8,116.5,117.4,98.6,95.8,92.0,92.2,92.1,102.4,105.8,107.2],"Project Management":[100.0,97.5,71.4,61.3,61.6,65.0,66.7,69.1,72.0,76.3,81.4,85.9,93.1,101.5,110.2,119.6,126.8,134.1,140.4,149.1,155.8,164.3,173.3,172.9,181.1,186.1,188.3,188.2,183.2,178.8,171.9,166.2,162.5,158.0,152.3,147.4,142.4,136.8,135.5,133.5,129.1,127.8,127.3,126.2,123.1,119.7,119.4,118.2,118.1,118.0,117.0,115.7,115.5,113.9,112.9,111.9,110.6,110.4,110.0,109.5,107.2,104.3,102.9,99.3,99.5,99.3,100.2,99.5,100.6,101.6,104.0,105.5,106.7,106.8,106.6,107.0,108.1,110.7,112.6,116.8,117.7,118.7],"Human Resources":[100.0,93.7,56.5,44.8,47.1,54.8,60.9,67.2,74.2,81.3,84.1,88.1,100.1,112.3,127.4,143.3,157.8,171.7,182.2,194.8,206.7,221.7,229.0,227.6,238.7,240.7,234.3,227.5,215.3,203.7,189.9,178.2,169.5,161.4,149.5,140.3,134.0,128.7,126.3,120.5,114.8,111.1,110.5,109.3,107.6,105.2,102.6,100.9,100.7,101.1,99.6,96.9,95.6,95.0,95.4,96.2,94.0,93.5,92.5,91.9,90.3,88.6,87.0,84.3,84.3,84.8,86.3,85.0,84.2,86.5,87.4,88.0,90.3,91.3,90.7,92.1,92.6,94.2,94.3,96.0,98.6,99.7],"United States (all)":[100.0,94.5,68.2,62.9,70.1,78.3,83.0,86.3,90.5,93.5,94.8,97.7,103.2,110.6,122.0,128.7,133.4,137.4,139.1,143.1,147.0,152.9,157.2,156.5,159.2,160.4,159.8,160.4,158.6,155.7,153.4,150.6,148.5,147.7,144.4,140.6,136.6,135.0,136.0,134.7,131.8,129.4,128.5,127.0,124.9,123.3,121.3,119.4,118.2,118.6,118.5,115.9,114.2,113.7,113.4,112.4,110.1,109.5,110.3,110.2,109.3,107.8,106.8,105.9,105.3,104.3,104.8,102.8,101.0,101.3,102.9,103.3,104.6,103.9,102.7,101.9,100.8,101.6,101.9,103.2,103.8,105.0]}};
+const $=s=>document.querySelector(s),tip=$('#tip');
+const covC={Full:'var(--full)',Partial:'var(--part)',None:'var(--none)'},covT={Full:'Full',Partial:'Partial',None:'No course'};
+const pct=x=>Math.round(x*100)+'%';
+function showTip(e,h){tip.innerHTML=h;tip.style.display='block';const w=tip.offsetWidth;tip.style.left=Math.min(e.clientX+14,innerWidth-w-8)+'px';tip.style.top=Math.max(4,Math.min(e.clientY+14,innerHeight-tip.offsetHeight-8))+'px'}
+const hideTip=()=>tip.style.display='none';
+const meas=D.sk.filter(s=>s[2][0]!==null),unm=D.sk.filter(s=>s[2][0]===null);
+const teach=k=>D.tm.filter(t=>t[1]===k);
+// lede
+const tot=meas.reduce((a,s)=>a+s[2][0],0),sh=c=>meas.filter(s=>s[1]===c).reduce((a,s)=>a+s[2][0],0)/tot;
+$('#lede').innerHTML='Weighting each measured technology by its prevalence across selected occupations, <b>'+pct(sh('Full'))+'</b> is fully taught, <b>'+pct(sh('Partial'))+'</b> is partly taught, and <b>'+pct(sh('None'))+'</b> appears in no BANA course.';
+const real=Math.round(sh('Full')*100);
+$('#gs').oninput=()=>$('#gv').textContent=$('#gs').value+'%';
+$('#gb').onclick=()=>{const g=+$('#gs').value,d=g-real;
+ $('#gres').innerHTML='You guessed <b>'+g+'%</b>. The estimated coverage figure is <b>'+real+'%</b>'+(d===0?', so you were exactly right.':', so you were '+Math.abs(d)+' points '+(d>0?'too high':'too low')+'.')+' Here is how that breaks down.';
+ $('#gctl').hidden=true;$('#gq').hidden=true;$('#lede').hidden=false;$('#lede').scrollIntoView({block:'nearest'})};
+// hiring
+const MN=D.months,N=MN.length,sectors=Object.keys(D.hire),pal={'Data & Analytics':'var(--red)','United States (all)':'var(--us)','Software Development':'#d1b179','Marketing':'#a7a5aa','Management':'#890519','Banking & Finance':'#6b6b6b','Accounting':'#8c6a1f','Project Management':'#b5b3b8','Human Resources':'#b8011c'};
+const sel=new Set(['Data & Analytics','United States (all)','Software Development','Marketing']);
+function drawHire(){const W=960,H=400,L=48,R=190,T=42,B=34,pw=W-L-R,ph=H-T-B;
+ const act=sectors.filter(s=>sel.has(s));let vs=act.flatMap(s=>D.hire[s]).filter(x=>x!=null);
+ const lo=Math.floor((Math.min(...vs,95)-4)/10)*10,hi=Math.ceil((Math.max(...vs,105)+4)/10)*10;
+ const X=i=>L+i/(N-1)*pw,Y=v=>T+(1-(v-lo)/(hi-lo))*ph;let o='';
+ for(let v=lo;v<=hi;v+=10)o+=`<line x1="${L}" x2="${L+pw}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text class="mut" x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+ o+=`<line x1="${L}" x2="${L+pw}" y1="${Y(100)}" y2="${Y(100)}" style="stroke:var(--fg)" stroke-dasharray="4 4"/>`;
+ o+=`<line x1="${L}" x2="${L+28}" y1="17" y2="17" style="stroke:var(--fg)" stroke-dasharray="4 4"/><text class="mut" x="${L+35}" y="21">100 – Base index (Feb 2020)</text>`;MN.forEach((m,i)=>{if(m.endsWith('-01'))o+=`<text class="mut" x="${X(i)}" y="${H-8}" text-anchor="middle">${m.slice(0,4)}</text>`});
+ const labels=act.map(s=>({s,y:Y(D.hire[s][N-1])})).sort((a,b)=>a.y-b.y); const spacing=17; labels.forEach((a,i)=>{a.ly=Math.max(a.y,T+7,i?labels[i-1].ly+spacing:T+7)}); for(let i=labels.length-1;i>=0;i--){labels[i].ly=Math.min(labels[i].ly,i===labels.length-1?H-B-5:labels[i+1].ly-spacing)};
+ act.forEach(s=>{const c=pal[s],d=D.hire[s].map((v,i)=>v==null?'':(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  const key=s==='Data & Analytics';o+=`<path d="${d}" fill="none" style="stroke:${c}" stroke-width="${key?3.5:2.5}"/>`;
+  const lv=D.hire[s][N-1],ly=labels.find(a=>a.s===s).ly;o+=`<path d="M${L+pw} ${Y(lv)} L${L+pw+8} ${Y(lv)} L${L+pw+20} ${ly}" fill="none" style="stroke:${c}" stroke-width="1.2"/><text x="${L+pw+24}" y="${ly+4}" style="font-weight:${key?700:400}">${s.replace(' (all)','')}</text>`});
+ o+='<line id="ch" y1="'+T+'" y2="'+(T+ph)+'" style="stroke:var(--fg)" opacity="0"/><rect id="hv" x="'+L+'" y="'+T+'" width="'+pw+'" height="'+ph+'" fill="transparent"/>';
+ const svg=$('#hire');svg.innerHTML=o;const hv=$('#hv');
+ hv.onmousemove=e=>{const r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(N-1,Math.round(((e.clientX-r.left)/r.width*W-L)/pw*(N-1))));
+  const c=$('#ch');c.setAttribute('x1',X(i));c.setAttribute('x2',X(i));c.setAttribute('opacity',.5);
+  showTip(e,'<b>'+MN[i]+'</b><br>'+act.map(s=>s.replace(' (all)','')+': '+D.hire[s][i]).join('<br>'))};
+ hv.onmouseleave=()=>{$('#ch').setAttribute('opacity',0);hideTip()}}
+$('#hchips').innerHTML=sectors.map(s=>`<button class="chip" aria-pressed="${sel.has(s)}" data-s="${s}">${s.replace(' (all)','')}</button>`).join('');
+$('#hchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset.s;sel.has(s)?sel.delete(s):sel.add(s);b.setAttribute('aria-pressed',sel.has(s));drawHire()};
+drawHire();
+const da=D.hire['Data & Analytics'],us=D.hire['United States (all)'],dl=da[N-1],pk=Math.max(...da.filter(x=>x!=null)),pi=da.indexOf(pk);
+$('#t1').innerHTML=`<strong>Data &amp; Analytics postings sit ${Math.round(100-dl)}% below February 2020</strong>, after peaking near ${Math.round(pk)} in ${MN[pi].slice(0,4)}. All U.S. postings are ${Math.round(us[N-1]-100)}% above that baseline. Demand for analytics talent is real but more selective, so graduates need the specific skills employers screen for.`;
+// bars
+let gi=0,cur=meas[0][0];const gname=D.G;
+$('#gchips').innerHTML=gname.map((g,i)=>`<button class="chip" aria-pressed="${i===0}" data-i="${i}">${g==='All selected'?'All families':g}${D.oc[g]?' ('+D.oc[g]+')':''}</button>`).join('');
+$('#gchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;gi=+b.dataset.i;[...$('#gchips').children].forEach((c,i)=>c.setAttribute('aria-pressed',i===gi));drawBars()};
+function drawBars(){const l=[...meas].sort((a,b)=>b[2][gi]-a[2][gi]);
+ $('#bars').innerHTML=l.map(s=>`<button class="row" data-k="${s[0]}" aria-pressed="${s[0]===cur}"><span>${s[0]}</span><span class="track"><i style="width:${s[2][gi]*100}%;background:${covC[s[1]]}"></i></span><span class="v">${pct(s[2][gi])}</span><span class="tg">${covT[s[1]]}</span></button>`).join('');
+ detail();const gaps=l.filter(s=>s[1]==='None'&&s[2][gi]>=.2);
+ $('#t2').innerHTML=`<strong>${gaps.length} skills in ${gi?gname[gi]:'the full set'} reach at least 20% of occupations with no course behind them</strong>${gaps.length?': '+gaps.map(s=>s[0]+' ('+pct(s[2][gi])+')').join(', ')+'.':'.'}`}
+function detail(){const s=D.sk.find(x=>x[0]===cur),t=teach(cur);
+ $('#detail').innerHTML=`<h3>${cur}</h3><p style="margin:6px 0 0">${s[2][gi]!=null?pct(s[2][gi])+' of '+(gi?gname[gi]:'selected')+' occupations list it. ':''}${t.length?'Taught in '+t.map(x=>'<b>'+x[0]+'</b> ('+(x[2]==='P'?'primary':'supporting')+')').join(', ')+'.':'<b>No BANA or math course in the mapping teaches it.</b>'}</p>`}
+$('#bars').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;[...$('#bars').children].forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===cur));detail();drawMx()};
+// matrix
+const cs=Object.keys(D.courses).sort(),sks=[...meas,...unm];
+function drawMx(){const L=235,T=55,cw=(1000-L-12)/cs.length,rh=27;let o='';
+ cs.forEach((c,i)=>{const x=L+i*cw+cw/2,parts=c.split(' ');o+=`<text x="${x}" y="17" text-anchor="middle" style="font-size:11px;font-weight:600" data-t="${c} · ${D.courses[c]}">${parts[0]}<tspan x="${x}" dy="14">${parts[1]}</tspan></text>`});
+ sks.forEach((s,j)=>{const y=T+j*rh+rh/2,on=s[0]===cur;
+  if(on)o+=`<rect x="0" y="${y-rh/2}" width="1000" height="${rh}" style="fill:var(--panel)"/>`;
+  o+=`<rect x="4" y="${y-6}" width="5" height="12" style="fill:${covC[s[1]]}"/><text x="17" y="${y+4}" style="font-size:11px;font-weight:${on?700:400}">${s[0]}</text><line x1="${L}" x2="988" y1="${y+rh/2}" y2="${y+rh/2}" style="stroke:var(--line)"/>`;
+  cs.forEach((c,i)=>{const t=D.tm.find(t=>t[0]===c&&t[1]===s[0]);if(t)o+=`<circle cx="${L+i*cw+cw/2}" cy="${y}" r="${t[2]==='P'?8:4}" style="fill:var(--fg)" data-t="${c} · ${D.courses[c]} · ${s[0]} (${t[2]==='P'?'primary':'supporting'})"/>`})});
+ const svg=$('#mx');svg.innerHTML=o;svg.onmousemove=e=>{const t=e.target.closest('[data-t]')?.dataset.t;t?showTip(e,t):hideTip()};svg.onmouseleave=hideTip}
+
+drawMx();
+const per=cs.map(c=>[c,D.tm.filter(t=>t[0]===c).length]).sort((a,b)=>b[1]-a[1]);
+const nm=meas.filter(s=>s[1]==='None').length;
+$('#t3').innerHTML=`<strong>${per[0][0]} carries ${per[0][1]} of ${D.tm.length} skill mappings.</strong> ${sks.filter(s=>{const t=teach(s[0]);return t.length===1&&t[0][0]===per[0][0]}).length?'Skills mapped exclusively to this course include '+sks.filter(s=>{const t=teach(s[0]);return t.length===1&&t[0][0]===per[0][0]}).map(s=>s[0]).join(', ')+'. ':''}Meanwhile ${nm} measurable skills are classified as having no coverage.`;
+// scatter
+const GC={Computing:'#e00122','Business & finance':'#d1b179',Management:'#a7a5aa'};
+function drawSc(){const gt=5,at=25;
+ const L=64,R=28,T=32,B=82,W=960,H=468,pw=W-L-R,ph=H-T-B,x0=16,x1=40,y0=-10,y1=36;
+ const X=v=>L+(v-x0)/(x1-x0)*pw,Y=v=>T+(1-(v-y0)/(y1-y0))*ph;let o='';
+ for(let v=-10;v<=36;v+=10)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text class="mut" x="${L-8}" y="${Y(v)+4}" text-anchor="end">${v}%</text>`;
+ for(let v=16;v<=40;v+=4)o+=`<text class="mut" x="${X(v)}" y="${T+ph+17}" text-anchor="middle">${v}%</text>`;
+ o+=`<rect x="${L}" y="${T}" width="${X(at)-L}" height="${Y(gt)-T}" style="fill:var(--red)" opacity=".1"/><line x1="${X(at)}" x2="${X(at)}" y1="${T}" y2="${T+ph}" style="stroke:var(--fg)" stroke-dasharray="4 4"/><line x1="${L}" x2="${W-R}" y1="${Y(gt)}" y2="${Y(gt)}" style="stroke:var(--fg)" stroke-dasharray="4 4"/>`;
+ o+=`<text x="${(L+X(at))/2}" y="${T-12}" text-anchor="middle" style="font-weight:700">Growing, less aligned</text><text x="${(X(at)+W-R)/2}" y="${T-12}" text-anchor="middle" style="font-weight:700">Growing, well aligned</text><text x="${(L+X(at))/2}" y="${T+ph+40}" text-anchor="middle" style="font-weight:700">Slower growth, less aligned</text><text x="${(X(at)+W-R)/2}" y="${T+ph+40}" text-anchor="middle" style="font-weight:700">Slower growth, well aligned</text><text x="${(L+W)/2}" y="${H-9}" text-anchor="middle" class="mut">Curriculum alignment (share of skills and knowledge covered)</text><text class="mut" transform="translate(14,${T+ph/2}) rotate(-90)" text-anchor="middle">Projected growth</text>`;
+ [...D.occ].sort((a,b)=>b[3]-a[3]).forEach((d,i)=>{o+=`<circle cx="${X(d[4])}" cy="${Y(d[2])}" r="${Math.max(4,Math.sqrt(d[3])*1.1)}" style="fill:${GC[d[1]]};stroke:var(--bg)" fill-opacity=".85" data-i="${D.occ.indexOf(d)}"/>`});
+ const svg=$('#sc');svg.innerHTML=o;svg.onmousemove=e=>{const i=e.target.dataset&&e.target.dataset.i;if(i==null)return hideTip();const d=D.occ[i];showTip(e,`<b>${d[0]}</b><br>${d[1]}<br>Growth ${d[2]}% · ${d[3]}k openings a year<br>Median pay $${d[5]}k · Coverage ${d[4]}%`)};svg.onmouseleave=hideTip;
+ const g=D.occ.filter(d=>d[2]>=gt),lo=g.filter(d=>d[4]<at),op=a=>a.reduce((s,d)=>s+d[3],0),big=[...lo].sort((a,b)=>b[3]-a[3]).slice(0,3).map(d=>d[0]);
+ $('#t4').innerHTML=`<strong>${lo.length} of ${g.length} growing occupations fall below the alignment line</strong>, representing ${Math.round(op(lo))}k of ${Math.round(op(g))}k yearly openings.${big.length?' Largest: '+big.join(', ')+'.':''} The best-aligned occupation reaches only ${Math.max(...D.occ.map(d=>d[4])).toFixed(0)}% coverage.`}
+drawSc();
+// recs
+const f=n=>D.sk.find(s=>s[0]===n)[2];
+$('#recs').innerHTML=[
+`<b>Teach ERP and CRM systems.</b> They appear in ${pct(f('ERP & CRM systems')[0])} of occupations, across all four families, and no mapped course covers them. A module in an existing course, such as Spreadsheet Analysis, would reach every career path.`,
+`<b>Add a cloud and version-control module.</b> In computing occupations, cloud appears in ${pct(f('Cloud computing')[2])} of roles and Git in ${pct(f('Git & version control')[2])}. Data Management and Analytics is the natural home.`,
+`<b>Deepen the partial skills.</b> Project management (${pct(f('Project management')[0])}) and software engineering (${pct(f('Software engineering')[0])}) are among the most requested skills, yet only partly covered.`,
+`<b>Watch generative AI.</b> Only ${pct(f('Generative AI & LLMs')[0])} of occupations list it today, but ${pct(f('Generative AI & LLMs')[2])} of computing roles do.`].map(x=>'<li>'+x+'</li>').join('');
+</script></body></html>
